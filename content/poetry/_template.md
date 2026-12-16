@@ -10,5 +10,4 @@ Status: hidden
 
 
 ## Ideas
-- Short story dramatic writing but telling a mundane activity like going poop
 - Short scary story
