@@ -10,4 +10,4 @@ Author: Mike Russell
 > - No sound came to answer me
 > - I sat lame, no way to flee
 > - Ego dies, no more tries
-> - It must be, now I agree
+> - It must be, I now agree
