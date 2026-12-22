@@ -54,12 +54,12 @@
 /* Base Design Tokens */
 @layer base {
   :root {
-    /* Semantic Palette - Light Theme */
-    --color-bg-canvas: #faf9f6;
+    /* Semantic Palette - Light Theme (Minimalistic White & Purple) */
+    --color-bg-canvas: #ffffff;
     --color-bg-surface: #ffffff;
-    --color-bg-subtle: #f4f3f0;
-    --color-bg-light: #faf9f6;
-    --color-bg-lighter: #f4f3f0;
+    --color-bg-subtle: #f5f3ff;
+    --color-bg-light: #ffffff;
+    --color-bg-lighter: #f8f7fc;
     --color-bg-white: #ffffff;
 
     --color-text-primary: #18181b;
@@ -82,11 +82,11 @@
 
     --color-tag-bg: #f5f3ff;
     --color-tag-text: #6d28d9;
-    --color-blockquote-bg: transparent;
+    --color-blockquote-bg: #f5f3ff;
 
-    --color-header-bg: rgba(250, 249, 246, 0.85);
-    --color-footer-from: #f4f3f0;
-    --color-footer-to: #faf9f6;
+    --color-header-bg: rgba(255, 255, 255, 0.88);
+    --color-footer-from: #f8f7fc;
+    --color-footer-to: #ffffff;
 
     --color-code-bg: #f4f4f5;
     --color-code-text: #18181b;
@@ -126,7 +126,7 @@
 
     --color-tag-bg: #1e1733;
     --color-tag-text: #c084fc;
-    --color-blockquote-bg: transparent;
+    --color-blockquote-bg: rgba(124, 58, 237, 0.12);
 
     --color-header-bg: rgba(12, 10, 18, 0.85);
     --color-footer-from: #14121e;
@@ -171,7 +171,7 @@
 
       --color-tag-bg: #1e1733;
       --color-tag-text: #c084fc;
-      --color-blockquote-bg: transparent;
+      --color-blockquote-bg: rgba(124, 58, 237, 0.12);
 
       --color-header-bg: rgba(12, 10, 18, 0.85);
       --color-footer-from: #14121e;
