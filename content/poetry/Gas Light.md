@@ -16,7 +16,7 @@ And Bella she is poor old me
 Victim of a witty devil
 In my insanity he revels
 Truth evasive planting doubt
-Clarity, assurance I'm ever without
+Clarity, assurance I'm without
 :::
 
 ## Notes
