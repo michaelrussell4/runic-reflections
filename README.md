@@ -35,6 +35,31 @@ This project is licensed under the Creative Commons Attribution-NonCommercial-No
 
 - [Pelican](https://getpelican.com/) for the static site generation.
 
+## Writing New Content
+
+Run `uv run inv new` for an interactive prompt that grabs text from your clipboard (or terminal / file), stamps the current date, wraps poems cleanly, and saves the file into `content/poetry/`.
+
+You can also pass flags directly, e.g.:
+
+```bash
+uv run inv new --title "My Poem" --clipboard --tag
+```
+
+Poems use fenced `:::poem` blocks—just paste plain lines with blank lines between stanzas (no `> -` prefixes needed):
+
+```markdown
+:::poem
+First line of the stanza
+Second line of the stanza
+
+First line of the second stanza
+:::
+```
+
+Inline Markdown (`*italics*`, `**bold**`, links) works normally inside lines, and regular `>` blockquotes in `## Notes` or essays render as prose quotes.
+
+Tags are added automatically by GitHub Actions on push to `main` for any entry missing a `Tags:` header (or with an empty `Tags:` line).
+
 ## Running locally
 
 Run `uv run inv build` to compile Tailwind CSS, compile the EPUB, and build the site.

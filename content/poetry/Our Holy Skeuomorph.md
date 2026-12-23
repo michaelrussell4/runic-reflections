@@ -4,30 +4,32 @@ Category: Poetry
 Author: Mike Russell
 Tags: religious, philosophical, existential, reflective
 
-> - I have for you a riddle
-> - I fear to tell you of
-> - For some cannot abide it
-> - Nor suffer it with love
-> - So rather I will answer
-> - And leave the question mute
-> - Perhaps you can discern it
-> - If only you're astute
-> - I now proceed to answer
-> - A riddle with a puzzle
-> - The answer in and of itself
-> - May understanding muddle
-> - The holy tabernacle
-> - The body of our God
-> - Is a sacred vestige
-> - Though it may seem flawed
-> - A skeuomorph it is
-> - A consecrated trace
-> - A nod to His beginning
-> - The start of a human race
-> - A digital clock with hands
-> - A modern phone with a chime
-> - Wood designs on plastic signs
-> - The archetypes of time
+:::poem
+I have for you a riddle
+I fear to tell you of
+For some cannot abide it
+Nor suffer it with love
+So rather I will answer
+And leave the question mute
+Perhaps you can discern it
+If only you're astute
+I now proceed to answer
+A riddle with a puzzle
+The answer in and of itself
+May understanding muddle
+The holy tabernacle
+The body of our God
+Is a sacred vestige
+Though it may seem flawed
+A skeuomorph it is
+A consecrated trace
+A nod to His beginning
+The start of a human race
+A digital clock with hands
+A modern phone with a chime
+Wood designs on plastic signs
+The archetypes of time
+:::
 
 ## Notes
 

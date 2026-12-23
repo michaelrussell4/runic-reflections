@@ -4,7 +4,9 @@ Category: Poetry
 Author: Mike Russell
 Tags: nature, educational
 
-> - The birds and bees
-> - Carry pollin and seeds
-> - Conveying life: fecundity
-> - They know best what it means to breed
+:::poem
+The birds and bees
+Carry pollin and seeds
+Conveying life: fecundity
+They know best what it means to breed
+:::

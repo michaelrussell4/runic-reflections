@@ -4,7 +4,9 @@ Category: Poetry
 Author: Mike Russell
 Tags: childrens, whimsical, narrative
 
-> - I ran so fast
-> - A goodly run
-> - Well weather cast
-> - But veriest fun
+:::poem
+I ran so fast
+A goodly run
+Well weather cast
+But veriest fun
+:::

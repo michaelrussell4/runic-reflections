@@ -4,6 +4,8 @@ Category: Poetry
 Author: Mike Russell
 Tags: nature, seasonal, melancholic, reflective
 
-> - Searing heat pulses
-> - Calmed by cool breezes soft still
-> - A white sheet covers
+:::poem
+Searing heat pulses
+Calmed by cool breezes soft still
+A white sheet covers
+:::

@@ -5,16 +5,12 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "google-genai>=3.8.0",
     "invoke>=3.0.3",
     "livereload>=2.7.1",
     "pelican[markdown]>=4.11.0",
     "pytailwindcss>=0.3.0",
     "tqdm>=4.67.3",
-]
-
-[dependency-groups]
-dev = [
-    "google-genai>=1.10.0",
 ]
 
 [tool.uv]

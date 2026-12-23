@@ -4,10 +4,12 @@ Category: Poetry
 Author: Mike Russell
 Tags: philosophical, existential, abstract, reflective
 
-> - A step towards light and darkness grows
-> - When one eye doubts, the other knows
-> - Death or ignorance—knowledge or life
-> - Incomplete will be your strife
+:::poem
+A step towards light and darkness grows
+When one eye doubts, the other knows
+Death or ignorance—knowledge or life
+Incomplete will be your strife
+:::
 
 # Notes
 

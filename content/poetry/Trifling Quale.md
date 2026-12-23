@@ -4,10 +4,12 @@ Category: Poetry
 Author: Mike Russell
 Tags: existential, melancholic, philosophical, serious
 
-> - The human being: wretched man
-> - Not for well being: his program
-> - Survive and breed: his duty bound
-> - His pleading voice: a minor sound
+:::poem
+The human being: wretched man
+Not for well being: his program
+Survive and breed: his duty bound
+His pleading voice: a minor sound
+:::
 
 # Notes
 

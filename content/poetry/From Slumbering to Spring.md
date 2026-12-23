@@ -4,9 +4,11 @@ Category: Poetry
 Author: Mike Russell
 Tags: nature, seasonal, reflective
 
-> - Still cold dormancy
-> - Quickened by a pleasant warmth
-> - Vital green of spring
+:::poem
+Still cold dormancy
+Quickened by a pleasant warmth
+Vital green of spring
+:::
 
 # Notes
 

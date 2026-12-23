@@ -4,7 +4,9 @@ Category: Poetry
 Author: Mike Russell
 Tags: existential, philosophical, abstract, reflective
 
-> - A brain
-> - A name
-> - Feral nature
-> - Who's to blame?
+:::poem
+A brain
+A name
+Feral nature
+Who's to blame?
+:::

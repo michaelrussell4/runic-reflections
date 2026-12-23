@@ -4,15 +4,17 @@ Category: Poetry
 Author: Mike Russell
 Tags: logophile, narrative, whimsical
 
-> - A farmer once ceded his land he'd seeded
-> - His wife proceeded to intercede
-> - He had to concede, or she'd secede
-> - But they hadn't the money to proceed
-> - For a time, the man receded
-> - They went to the bank—the wife preceded
-> - She asked for a loan, the bank acceded
-> - Their land's value, their loan exceeded
-> - They bought it back, the farmer then weeded
+:::poem
+A farmer once ceded his land he'd seeded
+His wife proceeded to intercede
+He had to concede, or she'd secede
+But they hadn't the money to proceed
+For a time, the man receded
+They went to the bank—the wife preceded
+She asked for a loan, the bank acceded
+Their land's value, their loan exceeded
+They bought it back, the farmer then weeded
+:::
 
 # Notes
 

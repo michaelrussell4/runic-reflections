@@ -4,8 +4,10 @@ Category: Poetry
 Author: Mike Russell
 Tags: philosophical, reflective, serious
 
-> - Only in simplicity
-> - Can there be felicity
-> - To flex and strain
-> - Will my bliss bane
-> - I state with authenticity
+:::poem
+Only in simplicity
+Can there be felicity
+To flex and strain
+Will my bliss bane
+I state with authenticity
+:::

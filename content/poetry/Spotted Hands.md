@@ -4,8 +4,10 @@ Category: Poetry
 Author: Mike Russell
 Tags: philosophical, reflective, serious, narrative
 
-> - His shirt was white
-> - His demeanor bright
-> - His actions kind
-> - Surprised to find
-> - His hands were spotted black
+:::poem
+His shirt was white
+His demeanor bright
+His actions kind
+Surprised to find
+His hands were spotted black
+:::

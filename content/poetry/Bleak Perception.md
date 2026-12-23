@@ -4,18 +4,20 @@ Category: Poetry
 Author: Mike Russell
 Tags: existential, melancholic, philosophical, abstract
 
-> - Fetus of an indifferent womb
-> - Circumstance trades fortune for gloom
-> - Use of mind is detrimental
-> - Truth may not be transcendental
-> - Obsequious submission lives
-> - Persuasive means say fact deprives
-> - Ponderance is irrelevant
-> - Nature can't be malevolent
-> - Thought leads to death if progress halts
-> - Forget, obey, expunge all fault
-> - Mother favors that which will last
-> - Circles repeat but have no past
+:::poem
+Fetus of an indifferent womb
+Circumstance trades fortune for gloom
+Use of mind is detrimental
+Truth may not be transcendental
+Obsequious submission lives
+Persuasive means say fact deprives
+Ponderance is irrelevant
+Nature can't be malevolent
+Thought leads to death if progress halts
+Forget, obey, expunge all fault
+Mother favors that which will last
+Circles repeat but have no past
+:::
 
 ## Meaning & Commentary
 

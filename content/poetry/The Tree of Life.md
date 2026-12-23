@@ -4,20 +4,22 @@ Category: Poetry
 Author: Mike Russell
 Tags: religious, philosophical, existential
 
-> - In the midst of eternity
-> - There lies a man, a sacred tree
-> - From him there grows the fruit of light
-> - Which if partaken lends new life
-> - When man fell this tree was taken
-> - Piercing heart and love forsaken
-> - In its place a sapling rose
-> - Whom man did smite with deadly blows
-> - From it oozed sweet myrrh and wine
-> - Mouth to partake and head enshrine
-> - The tree was split and hell redeemed
-> - For those who in a slumber dreamed
-> - From the grave rose beauty and blind
-> - New life begun from the first kind
+:::poem
+In the midst of eternity
+There lies a man, a sacred tree
+From him there grows the fruit of light
+Which if partaken lends new life
+When man fell this tree was taken
+Piercing heart and love forsaken
+In its place a sapling rose
+Whom man did smite with deadly blows
+From it oozed sweet myrrh and wine
+Mouth to partake and head enshrine
+The tree was split and hell redeemed
+For those who in a slumber dreamed
+From the grave rose beauty and blind
+New life begun from the first kind
+:::
 
 ## Notes
 

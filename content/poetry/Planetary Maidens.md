@@ -4,15 +4,17 @@ Category: Poetry
 Author: Mike Russell
 Tags: nature, philosophical, serious
 
-> - Rolling marbles circle
-> - 'Round a candle steer
-> - Goodly mothers fertile
-> - Marvelous and fair
-> - <br>
-> - Dance ye puerile dames
-> - Sing ye stellar spheres
-> - Before his glorious flames
-> - Bring forth the life you bear
+:::poem
+Rolling marbles circle
+'Round a candle steer
+Goodly mothers fertile
+Marvelous and fair
+
+Dance ye puerile dames
+Sing ye stellar spheres
+Before his glorious flames
+Bring forth the life you bear
+:::
 
 # Notes
 

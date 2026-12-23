@@ -4,7 +4,9 @@ Category: Poetry
 Author: Mike Russell
 Tags: logophile, philosophical, reflective, serious
 
-> - Meretricious tawdry
-> - Effusive pulchritude
-> - Together are found broadly
-> - They man's way occlude
+:::poem
+Meretricious tawdry
+Effusive pulchritude
+Together are found broadly
+They man's way occlude
+:::

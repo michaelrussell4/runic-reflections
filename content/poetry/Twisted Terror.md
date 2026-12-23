@@ -4,19 +4,21 @@ Category: Poetry
 Author: Mike Russell
 Tags: melancholic, reflective, existential, nostalgic
 
-> - Once I lived in harmony
-> - Love and beauty were had and given
-> - Purpose was tacet
-> - Creativity within
-> - <br>
-> - I fell and I fell
-> - Fallen in Hell
-> - No love just consumption
-> - No beauty exploitation
-> - Purpose—none; numb
-> - Creativity run faint
-> - <br>
-> - Can you mend broken glass?
-> - Repair a heart turgid and torn?
-> - Weeds and thorns choke it fast
-> - Vessel for this misery borne
+:::poem
+Once I lived in harmony
+Love and beauty were had and given
+Purpose was tacet
+Creativity within
+
+I fell and I fell
+Fallen in Hell
+No love just consumption
+No beauty exploitation
+Purpose—none; numb
+Creativity run faint
+
+Can you mend broken glass?
+Repair a heart turgid and torn?
+Weeds and thorns choke it fast
+Vessel for this misery borne
+:::

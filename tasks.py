@@ -86,6 +86,32 @@ def build_tailwind(c):
 
 
 @task
+def new(c, title=None, category=None, clipboard=False, file=None, notes=None, draft=False, tag=False):
+    """Create a new poem, essay, story, or review entry interactively."""
+    import new_entry
+
+    argv = []
+    if title:
+        argv += ["--title", title]
+    if category:
+        argv += ["--category", category]
+    if clipboard:
+        argv.append("--clipboard")
+    if file:
+        argv += ["--file", file]
+    if notes is not None:
+        argv += ["--notes", notes]
+    if draft:
+        argv.append("--draft")
+    if tag:
+        argv.append("--tag")
+
+    rc = new_entry.main(argv)
+    if rc:
+        sys.exit(rc)
+
+
+@task
 def clean(c):
     """Remove generated files"""
     if os.path.isdir(CONFIG["deploy_path"]):

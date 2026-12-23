@@ -6,13 +6,17 @@ Tags: existential, philosophical, reflective, melancholic
 
 <img src="{static}/images/Woman_teaching_geometry.jpg" class="poem-img">
 
-> - First rules, then exceptions
+:::poem
+First rules, then exceptions
+:::
 
 First milk, then meat: arithmetic before negatives, algebra before calculus, Newtonian physics before relativity. Reconstruction is a necessary component of the learning journey—pedagogy assumes it.
 
-> - When I was a child, I spoke like a child, I thought like a child, I reasoned like a child. When I became a man, I gave up childish ways.
-> 
-> - — 1 Corinthians 13:11
+:::poem
+When I was a child, I spoke like a child, I thought like a child, I reasoned like a child. When I became a man, I gave up childish ways.
+
+— 1 Corinthians 13:11
+:::
 
 Alas, our blissful naiveté of childhood is no match for the cold, hard reality we must survive in adulthood. Our paradisaical paradigm must undergo a violent metamorphosis.
 

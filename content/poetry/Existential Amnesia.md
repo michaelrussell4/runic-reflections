@@ -4,16 +4,18 @@ Category: Poetry
 Author: Mike Russell
 Tags: philosophical, existential, reflective, melancholic
 
-> - Reflections, echoes, shadows be
-> - Figures in this cave I see
-> - Figments of reality
-> - Foolish me, I do agree
-> - I know none else
-> - I cannot see
-> - These wispy elves
-> - They cannot be
-> - How I got here know I not
-> - My memory has someone wrought
+:::poem
+Reflections, echoes, shadows be
+Figures in this cave I see
+Figments of reality
+Foolish me, I do agree
+I know none else
+I cannot see
+These wispy elves
+They cannot be
+How I got here know I not
+My memory has someone wrought
+:::
 
 ## Notes
 

@@ -4,7 +4,9 @@ Category: Poetry
 Author: Mike Russell
 Tags: melancholic, romantic, serious, narrative
 
-> - Lupine laments for a lunar bride
-> - Like piercing pleas which yearn and pine
-> - Rouse his rancor and rife esprit
-> - A haunting hunt. Hungry is he.
+:::poem
+Lupine laments for a lunar bride
+Like piercing pleas which yearn and pine
+Rouse his rancor and rife esprit
+A haunting hunt. Hungry is he.
+:::

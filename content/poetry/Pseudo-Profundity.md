@@ -4,14 +4,16 @@ Category: Poetry
 Author: Mike Russell
 Tags: philosophical, reflective, educational
 
-> - Though poet's obscure quip
-> - May seem sagacious wisdom
-> - Not every water's deep
-> - Hides treasures underneath
-> - Mistake not ambiguity
-> - For secrets beyond grasp
-> - Not everything's a symbol
-> - Sometimes it just is trash
+:::poem
+Though poet's obscure quip
+May seem sagacious wisdom
+Not every water's deep
+Hides treasures underneath
+Mistake not ambiguity
+For secrets beyond grasp
+Not everything's a symbol
+Sometimes it just is trash
+:::
 
 # Notes
 

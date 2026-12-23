@@ -4,9 +4,11 @@ Category: Poetry
 Author: Mike Russell
 Tags: melancholic, reflective, serious, abstract
 
-> - Ennui, fatigue, weary
-> - Empty, hungry, dreary
-> - Slipping, sleepy, scary
+:::poem
+Ennui, fatigue, weary
+Empty, hungry, dreary
+Slipping, sleepy, scary
+:::
 
 # Notes
 

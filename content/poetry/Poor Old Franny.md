@@ -4,7 +4,9 @@ Category: Poetry
 Author: Mike Russell
 Tags: comical, narrative, surreal, whimsical
 
-> - Silly Billy ate some chili
-> - Granny Franny to him fed
-> - Franny frowned when his belly groaned
-> - And now old Franny's dead
+:::poem
+Silly Billy ate some chili
+Granny Franny to him fed
+Franny frowned when his belly groaned
+And now old Franny's dead
+:::

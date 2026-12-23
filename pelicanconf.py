@@ -2,11 +2,16 @@
 
 import json
 import os
+import sys
 from datetime import datetime
 from math import ceil
 from string import capwords
 
 from pelican import signals
+
+_REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
 
 AUTHOR = "Michael Russell"
 SITENAME = "Runic Reflections"
@@ -72,6 +77,16 @@ DISQUS_SITENAME = None  # Enable comments if desired
 THEME = "rr-theme"
 STATIC_PATHS = ["images"]
 THEME_STATIC_PATHS = ["static"]
+
+MARKDOWN = {
+    "extension_configs": {
+        "markdown.extensions.codehilite": {"css_class": "highlight"},
+        "markdown.extensions.extra": {},
+        "markdown.extensions.meta": {},
+        "poem_markdown:PoemExtension": {},
+    },
+    "output_format": "html5",
+}
 
 # Dynamically extract current cache-busted asset name
 TAILWIND_CSS = "tailwind.css"

@@ -4,18 +4,23 @@ Category: Poetry
 Author: Mike Russell
 Tags: philosophical, religious, fantasy, existential
 
-> - Oh how I **pine** for Wisdom
-> - Before riches I put her
-> - As the wisest of men
-> - I would make single mine eye<br>
-> - like the **Terrible** one
-> - For a drink of her cup to buy
-> - Forsaken, he paid as the **Great**est<br>
-> - Hung on tree with pierced side
-> - Three square days staring in the abyss
-> - Surely, he **pined** for Wisdom<br>
-> - He drank of her cup
-> - From her runes his magik did burgeon
+:::poem
+Oh how I **pine** for Wisdom
+Before riches I put her
+As the wisest of men
+I would make single mine eye
+
+like the **Terrible** one
+For a drink of her cup to buy
+Forsaken, he paid as the **Great**est
+
+Hung on tree with pierced side
+Three square days staring in the abyss
+Surely, he **pined** for Wisdom
+
+He drank of her cup
+From her runes his magik did burgeon
+:::
 
 ## Notes
 

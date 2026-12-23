@@ -4,9 +4,11 @@ Category: Poetry
 Author: Mike Russell
 Tags: logophile, philosophical, reflective, serious
 
-> - Ascetic abnegation
-> - Resisting all temptation
-> - Averruncating avarice
-> - Agelast not clamorous
-> - Anodynes for ailment
-> - An aegis against assailants
+:::poem
+Ascetic abnegation
+Resisting all temptation
+Averruncating avarice
+Agelast not clamorous
+Anodynes for ailment
+An aegis against assailants
+:::

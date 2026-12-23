@@ -4,20 +4,22 @@ Category: Poetry
 Author: Mike Russell
 Tags: logophile, fantasy, romantic, reflective
 
-> - I hear a song
-> - A **peaceful piece**
-> - **Full** of long
-> - Notes not to cease
-> - <br>
-> - I see a sight
-> - A **maiden made**
-> - **In** lovely light
-> - Her prayer she gave
-> - <br>
-> - I rode a steed
-> - A great **knight's mare**
-> - Quick to her need
-> - From ill **nightmare**
+:::poem
+I hear a song
+A **peaceful piece**
+**Full** of long
+Notes not to cease
+
+I see a sight
+A **maiden made**
+**In** lovely light
+Her prayer she gave
+
+I rode a steed
+A great **knight's mare**
+Quick to her need
+From ill **nightmare**
+:::
 
 ## Notes
 

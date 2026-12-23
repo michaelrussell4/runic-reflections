@@ -4,11 +4,13 @@ Category: Poetry
 Author: Mike Russell
 Tags: melancholic, reflective, serious, existential
 
-> - Maybe I need to sweep
-> - Baby cries feed to sleep
-> - Achy thighs lead to weep
-> - Steady eyes plead to keep
-> - Fading mind
+:::poem
+Maybe I need to sweep
+Baby cries feed to sleep
+Achy thighs lead to weep
+Steady eyes plead to keep
+Fading mind
+:::
 
 ## Meaning & Commentary
 

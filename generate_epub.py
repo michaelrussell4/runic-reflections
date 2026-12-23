@@ -1,10 +1,15 @@
 import os
 import re
+import sys
 import zipfile
 import uuid
 from datetime import datetime
 import xml.etree.ElementTree as ET
 import html as html_lib
+
+_REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
 
 # Attempt to import markdown, which is installed in the pelican environment
 try:
@@ -280,6 +285,31 @@ p {
 }
 
 /* Poetry specific layouts */
+.poem-block {
+  margin: 1.5em auto;
+  max-width: 32em;
+}
+
+.poem-stanza {
+  margin: 0;
+}
+
+.poem-stanza + .poem-stanza {
+  margin-top: 1.4em;
+}
+
+.poem-block .poem-line {
+  text-align: left;
+  text-indent: -1.5em;
+  padding-left: 1.5em;
+  margin: 0 0 0.6em 0;
+  line-height: 1.5;
+}
+
+.poem-block .poem-line:last-child {
+  margin-bottom: 0;
+}
+
 blockquote {
   margin: 1.5em auto;
   max-width: 32em;
@@ -539,7 +569,7 @@ tr:nth-child(even) {
                 ch_filename = f"chapters/poem_{poem['slug']}.xhtml"
                 ch_id = f"poem_{poem['slug']}"
                 
-                body_html = markdown.markdown(poem['body'], extensions=['extra'], output_format='xhtml')
+                body_html = markdown.markdown(poem['body'], extensions=['extra', 'poem_markdown:PoemExtension'], output_format='xhtml')
                 body_html = fix_xhtml_tags(body_html)
                 body_html = process_images(body_html, epub, manifest_items)
                 body_html = clean_html_entities(body_html)

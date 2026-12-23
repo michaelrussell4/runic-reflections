@@ -4,13 +4,15 @@ Category: Poetry
 Author: Mike Russell
 Tags: surreal, narrative, satirical, comical
 
-> - He's a pool of mud and clay
-> - Fisherman fish all day
-> - Tweeker's have time to play
-> - Drink with the devil
-> - Redneckery revel
-> - A pig whose life's in flux
-> - That slapping monkey sucks
+:::poem
+He's a pool of mud and clay
+Fisherman fish all day
+Tweeker's have time to play
+Drink with the devil
+Redneckery revel
+A pig whose life's in flux
+That slapping monkey sucks
+:::
 
 # Notes
 

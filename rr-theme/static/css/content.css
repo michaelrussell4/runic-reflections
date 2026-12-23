@@ -78,7 +78,10 @@
 }
 
 /* Poetry Presentation */
-/* Pelican compiles markdown poetry (> - line) into blockquote > ul > li */
+/* Supports both :::poem blocks (.poem-block) and legacy (> - line) blockquote > ul > li */
+.poem-reading-canvas .poem-block,
+.entry-content .poem-block,
+.page-content .poem-block,
 .poem-reading-canvas blockquote,
 .entry-content blockquote,
 .page-content blockquote {
@@ -97,6 +100,35 @@
   text-align: left;
   box-sizing: border-box;
   overflow-wrap: break-word;
+}
+
+.poem-reading-canvas .poem-block .poem-stanza,
+.entry-content .poem-block .poem-stanza,
+.page-content .poem-block .poem-stanza {
+  margin: 0;
+}
+
+.poem-reading-canvas .poem-block .poem-stanza + .poem-stanza,
+.entry-content .poem-block .poem-stanza + .poem-stanza,
+.page-content .poem-block .poem-stanza + .poem-stanza {
+  margin-top: 1.55em;
+}
+
+.poem-reading-canvas .poem-block .poem-line,
+.entry-content .poem-block .poem-line,
+.page-content .poem-block .poem-line {
+  margin: 0 0 0.8em 0;
+  padding: 0;
+  line-height: 1.38;
+  letter-spacing: 0.01em;
+  color: inherit;
+  text-align: left;
+}
+
+.poem-reading-canvas .poem-block .poem-line:last-child,
+.entry-content .poem-block .poem-line:last-child,
+.page-content .poem-block .poem-line:last-child {
+  margin-bottom: 0;
 }
 
 /* For actual prose quotes without lists (e.g. Notes, essays, citations) */
@@ -257,14 +289,17 @@
 }
 
 /* Reading font-size modifier classes */
+.reading-size-sm .entry-content .poem-block,
 .reading-size-sm .entry-content blockquote {
   font-size: 1.05rem;
 }
 
+.reading-size-md .entry-content .poem-block,
 .reading-size-md .entry-content blockquote {
   font-size: 1.18rem;
 }
 
+.reading-size-lg .entry-content .poem-block,
 .reading-size-lg .entry-content blockquote {
   font-size: 1.35rem;
 }
@@ -281,6 +316,9 @@
     font-size: 1.75rem;
   }
 
+  .poem-reading-canvas .poem-block,
+  .entry-content .poem-block,
+  .page-content .poem-block,
   .poem-reading-canvas blockquote,
   .entry-content blockquote,
   .page-content blockquote {

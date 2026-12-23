@@ -4,18 +4,20 @@ Category: Poetry
 Author: Mike Russell
 Tags: surreal, fantasy, reflective, existential
 
-> - Again I find myself within
-> - Edifice of the ghoul and djinn
-> - Strange fantasms, traps and chasms
-> - Doleful creatures, ectoplasms
-> - Furtively, I hide and flee
-> - Futilely, we all agree
-> - No fear but curiosity
-> - Odd: my phobic callosity
-> - A familiar clairvoyance
-> - A slight annoyance
-> - I've been there so often
-> - Perhaps it's my coffin
+:::poem
+Again I find myself within
+Edifice of the ghoul and djinn
+Strange fantasms, traps and chasms
+Doleful creatures, ectoplasms
+Furtively, I hide and flee
+Futilely, we all agree
+No fear but curiosity
+Odd: my phobic callosity
+A familiar clairvoyance
+A slight annoyance
+I've been there so often
+Perhaps it's my coffin
+:::
 
 ## Notes
 
