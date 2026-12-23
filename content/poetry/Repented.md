@@ -2,6 +2,7 @@ Title: Repented
 Date: 2026/12/23 01:48PM
 Category: Poetry
 Author: Mike Russell
+Tags: reflective, satirical, logophile
 
 :::poem
 I thought my words astute
