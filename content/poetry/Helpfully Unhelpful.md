@@ -2,7 +2,7 @@ Title: Helpfully Unhelpful
 Date: 2025/02/28 04:05PM
 Category: Poetry
 Author: Mike Russell
-Tags: comical, narrative, satirical, whimsical
+Tags: humor, satire, psychology
 
 <blockquote>
 <ul>

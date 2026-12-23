@@ -2,7 +2,7 @@ Title: Tortuous Locution
 Date: 2025/01/07 04:14PM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, satirical, abstract, whimsical
+Tags: wordplay, language, satire
 
 :::poem
 Tantamount tautologies

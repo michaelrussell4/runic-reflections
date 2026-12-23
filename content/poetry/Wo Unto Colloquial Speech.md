@@ -2,7 +2,7 @@ Title: Wo Unto Colloquial Speech
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, educational, abstract, reflective
+Tags: language, wordplay
 
 :::poem
 What [orthography](https://www.merriam-webster.com/dictionary/orthography) [dictates](https://www.merriam-webster.com/dictionary/dictates) the [neologism](https://www.merriam-webster.com/dictionary/neologism)?

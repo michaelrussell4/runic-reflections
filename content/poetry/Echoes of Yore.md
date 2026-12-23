@@ -2,7 +2,7 @@ Title: Echos of Yore
 Date: 2025-01-31 11:58 AM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, fantasy, narrative, whimsical
+Tags: wordplay, fantasy
 
 :::poem
 I hear a song

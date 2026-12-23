@@ -2,7 +2,7 @@ Title: You Can Sing
 Date: 2025/03/19 04:14PM
 Category: Poetry
 Author: Mike Russell
-Tags: childrens, whimsical
+Tags: wordplay, childrens, humor
 
 :::poem
 What a good thing it is to sing

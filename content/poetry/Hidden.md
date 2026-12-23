@@ -2,7 +2,7 @@ Title: Hidden
 Date: 2026/12/22 04:16PM
 Category: Poetry
 Author: Mike Russell
-Tags: narrative, religious, serious
+Tags: cryptic, wordplay, morality, theology
 
 :::poem
 A man drove a yellow car

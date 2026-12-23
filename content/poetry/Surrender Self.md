@@ -2,7 +2,7 @@ Title: Surrender Self
 Date: 2025/01/08 10:45AM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, philosophical, religious, serious
+Tags: wordplay, language, morality
 
 :::poem
 Ascetic abnegation

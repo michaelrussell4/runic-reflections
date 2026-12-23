@@ -2,7 +2,7 @@ Title: Assent to Absent Answer
 Date: 2026/09/03 03:07PM
 Category: Poetry
 Author: Mike Russell
-Tags: melancholic, romantic, serious, abstract
+Tags: melancholy, epistemology, allegory
 
 :::poem
 Ignorance is not a lacking

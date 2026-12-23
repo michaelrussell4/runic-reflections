@@ -2,7 +2,7 @@ Title: Is Belief a Choice?
 Date: 2025/02/27 11:12PM
 Category: Poetry
 Author: Mike Russell
-Tags: philosophical, religious, reflective, serious
+Tags: epistemology, theology, morality
 
 :::poem
 Is belief a virtue

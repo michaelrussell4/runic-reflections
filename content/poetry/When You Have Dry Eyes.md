@@ -2,7 +2,7 @@ Title: When You Have Dry Eyes 😭
 Date: 2025/03/19 11:56AM
 Category: Poetry
 Author: Mike Russell
-Tags: childrens, comical, whimsical
+Tags: childrens, humor, wordplay
 
 :::poem
 If your eye is dry, try to cry

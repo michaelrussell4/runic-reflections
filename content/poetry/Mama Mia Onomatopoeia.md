@@ -2,7 +2,7 @@ Title: Mama Mia Onomatopoeia
 Date: 2024/09/05 12:53PM
 Category: Poetry
 Author: Mike Russell
-Tags: childrens, educational, whimsical
+Tags: childrens, wordplay, humor
 
 :::poem
 The buzz of the bee

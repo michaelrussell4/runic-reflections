@@ -2,7 +2,7 @@ Title: Gardens & Trees
 Date: 2025/02/14 09:14PM
 Category: Poetry
 Author: Mike Russell
-Tags: religious, reflective, serious, nature
+Tags: theology, allegory
 
 :::poem
 First in Eden now Gethsemane

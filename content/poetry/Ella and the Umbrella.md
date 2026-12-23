@@ -2,7 +2,7 @@ Title: Ella And The Umbrella ☂️
 Date: 2024/09/04 04:14PM
 Category: Poetry
 Author: Mike Russell
-Tags: childrens, comical, whimsical
+Tags: childrens, humor, wordplay
 
 :::poem
 What do you do, dear Ella

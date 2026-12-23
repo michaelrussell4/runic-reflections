@@ -2,7 +2,7 @@ Title: Within the Walls of Language
 Date: 2025/12/30 04:50PM
 Category: Poetry
 Author: Mike Russell
-Tags: fantasy, logophile, narrative, whimsical
+Tags: allegory, epistemology, language, wordplay
 
 :::poem
 A mute man strolled along a stream

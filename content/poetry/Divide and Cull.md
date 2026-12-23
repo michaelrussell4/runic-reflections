@@ -2,7 +2,7 @@ Title: Divide And Cull
 Date: 2024/10/15 11:27AM
 Category: Poetry
 Author: Mike Russell
-Tags: abstract, existential, philosophical, religious
+Tags: allegory, mythology, psychology, theology
 
 :::poem
 A point, a circle, a sphere, a self

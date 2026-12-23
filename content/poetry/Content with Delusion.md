@@ -2,7 +2,7 @@ Title: Content with Delusion 🐘
 Date: 2025/04/22 10:27AM
 Category: Poetry
 Author: Mike Russell
-Tags: narrative, philosophical, surreal, whimsical
+Tags: allegory, epistemology, existential, theology
 
 :::poem
 My house was built upon a stone

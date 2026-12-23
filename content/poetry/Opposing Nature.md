@@ -2,7 +2,7 @@ Title: Opposing Nature 🌳🔥
 Date: 2025/04/22 11:11AM
 Category: Poetry
 Author: Mike Russell
-Tags: nature, philosophical, reflective, serious
+Tags: nature, theology, existential
 
 :::poem
 What is good and what is bad?

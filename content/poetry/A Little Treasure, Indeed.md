@@ -2,7 +2,7 @@ Title: A Little Treasure, Indeed
 Date: 2025/04/22 01:24PM
 Category: Poetry
 Author: Mike Russell
-Tags: existential, philosophical, reflective, serious
+Tags: morality, existential, satire
 
 :::poem
 Debauchery is reason, they say

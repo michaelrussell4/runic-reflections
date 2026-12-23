@@ -2,7 +2,7 @@ Title: The Cryptic Poem 2
 Date: 2019/07/15 10:45AM
 Category: Poetry
 Author: Mike Russell
-Tags: whimsical, logophile
+Tags: cryptic, wordplay
 
 :::poem
 He’ll fix your pipes

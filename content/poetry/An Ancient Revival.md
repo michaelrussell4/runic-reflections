@@ -2,7 +2,7 @@ Title: An Ancient Revival
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, narrative, religious, serious
+Tags: mythology, wordplay, cryptic, existential
 
 :::poem
 Her scales doth weigh my heart

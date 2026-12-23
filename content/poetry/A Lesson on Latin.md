@@ -2,7 +2,7 @@ Title: A Lesson on Latin
 Date: 2025/04/16 11:59AM
 Category: Poetry
 Author: Mike Russell
-Tags: childrens, educational, logophile, whimsical
+Tags: language, childrens, humor, wordplay
 
 :::poem
 Old lady Latin oft rears her head

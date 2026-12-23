@@ -2,7 +2,7 @@ Title: A Lesson on Greek
 Date: 2025/04/16 02:55PM
 Category: Poetry
 Author: Mike Russell
-Tags: childrens, educational, logophile, whimsical
+Tags: language, childrens, humor
 
 :::poem
 Mr. Greek he likes to sneak

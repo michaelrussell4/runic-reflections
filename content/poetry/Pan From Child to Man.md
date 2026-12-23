@@ -2,7 +2,7 @@ Title: Pan: From Child to Man
 Date: 2025/04/17 12:42PM
 Category: Poetry
 Author: Mike Russell
-Tags: existential, melancholic, philosophical, reflective
+Tags: epistemology, existential, melancholy, allegory
 
 :::poem
 A tranquil weltanschauung

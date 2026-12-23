@@ -2,7 +2,7 @@ Title: The Birds and the Bees 🐦🐝
 Date: 2026/01/30 01:09 PM
 Category: Poetry
 Author: Mike Russell
-Tags: nature, educational, whimsical
+Tags: nature, wordplay
 
 :::poem
 The birds and bees

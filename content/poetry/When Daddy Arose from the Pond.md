@@ -2,7 +2,7 @@ Title: When Daddy Arose from the Pond 🦆
 Date: 2026/01/30 02:01 PM
 Category: Poetry
 Author: Mike Russell
-Tags: childrens, comical, fantasy, whimsical
+Tags: childrens, humor, fantasy, family
 
 :::poem
 After Daddy fell into the pond

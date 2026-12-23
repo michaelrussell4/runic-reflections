@@ -2,7 +2,7 @@ Title: Existential Amnesia
 Date: 2025/02/03 10:08PM
 Category: Poetry
 Author: Mike Russell
-Tags: philosophical, existential, reflective, melancholic
+Tags: allegory, epistemology, existential, melancholy
 
 :::poem
 Reflections, echoes, shadows be

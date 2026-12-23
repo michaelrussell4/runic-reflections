@@ -2,7 +2,7 @@ Title: The Language of Animals
 Date: 2025/03/07 04:25PM
 Category: Poetry
 Author: Mike Russell
-Tags: childrens, educational, logophile, nature
+Tags: childrens, language, nature, wordplay
 
 :::poem
 The grazing cows who chomp on hay

@@ -2,7 +2,7 @@ Title: Rising Star 🌟
 Date: 2025/04/08 04:23PM
 Category: Poetry
 Author: Mike Russell
-Tags: adventurous, fantasy, narrative, nostalgic
+Tags: fantasy, cryptic, mythology
 
 :::poem
 An evil force infecting darkness

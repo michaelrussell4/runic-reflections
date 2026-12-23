@@ -2,7 +2,7 @@ Title: Use Vinegar
 Date: 2026/03/02 04:54PM
 Category: Poetry
 Author: Mike Russell
-Tags: comical, satirical, whimsical
+Tags: humor, wordplay
 
 :::poem
 Some people say better use honey

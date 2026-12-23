@@ -2,7 +2,7 @@ Title: Things
 Date: 2026/01/30 01:21 PM
 Category: Poetry
 Author: Mike Russell
-Tags: nature, reflective, whimsical
+Tags: nature, wordplay, childrens
 
 :::poem
 Nature green, fire red

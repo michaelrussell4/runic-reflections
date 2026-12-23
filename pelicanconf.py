@@ -31,29 +31,30 @@ TIMEZONE = "America/Denver"
 
 DEFAULT_LANG = "en"
 
-STANDARD_TAGS = (
-    "abstract",
-    "adventurous",
-    "childrens",
-    "comical",
-    "educational",
-    "existential",
-    "fantasy",
-    "logophile",
-    "melancholic",
-    "narrative",
-    "nature",
-    "nostalgic",
-    "philosophical",
-    "reflective",
-    "religious",
-    "romantic",
-    "satirical",
-    "seasonal",
-    "serious",
-    "surreal",
-    "whimsical",
-)
+STANDARD_TAG_DEFINITIONS = {
+    "allegory": "parables, fables, extended metaphors, and symbolic tales",
+    "childrens": "nursery rhymes, bedtime verse, and playful kid-friendly pieces",
+    "cryptic": "riddles, ciphers, puzzles, veiled allusions, and hidden meanings",
+    "culture": "modernity, society, media, politics, institutions, and contemporary life",
+    "devotional": "prayers, psalms, praise, worship, and personal cries to God",
+    "epistemology": "truth, knowledge, doubt, logic, perception, and skepticism",
+    "existential": "meaning of life, purpose, mortality, ennui, and the human condition",
+    "family": "marriage, parenting, home, childhood, and domestic life",
+    "fantasy": "magic, ghosts, monsters, whimsical creatures, and imaginative worlds",
+    "humor": "lighthearted comedy, silliness, absurdity, and playful wit",
+    "language": "linguistics, etymology, archaic dialects, grammar, and how words shape meaning",
+    "melancholy": "grief, gloom, sorrow, burnout, longing, and inner struggle",
+    "morality": "virtue, vice, ego, pride, humility, self-will, and conscience",
+    "mythology": "Norse, Greek, Egyptian, or classical myths, legends, and archetypes",
+    "nature": "animals, plants, seasons, landscapes, and nature's beauty or harshness",
+    "psychology": "mind, consciousness, self-deception, emotion, dreams, and human behavior",
+    "satire": "irony, parody, lampooning, and pointed critique of folly or hypocrisy",
+    "science": "math, physics, computing, AI, and scientific inquiry or skepticism",
+    "theology": "God, scripture, doctrine, theodicy, creation, and religious philosophy",
+    "wordplay": "puns, homophones, lipograms, alliteration, rhyme games, and idioms",
+}
+
+STANDARD_TAGS = tuple(STANDARD_TAG_DEFINITIONS.keys())
 
 # Feed generation
 SOCIAL = None  # Can add social media links here if desired

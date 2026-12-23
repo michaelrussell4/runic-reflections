@@ -2,7 +2,7 @@ Title: Cursed Heisenberg
 Date: 2025/02/19 08:09PM
 Category: Poetry
 Author: Mike Russell
-Tags: philosophical, existential, abstract, reflective
+Tags: epistemology, science, existential
 
 :::poem
 A step towards light and darkness grows

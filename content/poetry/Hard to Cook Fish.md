@@ -2,7 +2,7 @@ Title: Hard To Cook Fish
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: comical, narrative, whimsical, childrens
+Tags: humor, childrens
 
 :::poem
 A pair of fish, Jim caught him two

@@ -2,7 +2,7 @@ Title: The King
 Date: 2024/11/05 01:44PM
 Category: Poetry
 Author: Mike Russell
-Tags: philosophical, melancholic, religious, logophile
+Tags: mythology, epistemology, wordplay, melancholy
 
 :::poem
 **Th**e hanged god's <ins>**th**irst</ins>: my <ins>curse</ins>

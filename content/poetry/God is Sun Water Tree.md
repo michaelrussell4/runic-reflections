@@ -2,7 +2,7 @@ Title: God is Sun, Water, Tree
 Date: 2025-02-05 08:20AM
 Category: Poetry
 Author: Mike Russell
-Tags: religious, nature, reflective, serious
+Tags: devotional, theology, nature, allegory
 
 :::poem
 Thou art the sun with light sublime

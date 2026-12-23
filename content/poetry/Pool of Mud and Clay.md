@@ -2,7 +2,7 @@ Title: Pool of Mud and Clay 🐷
 Date: 2025/04/01 12:15PM
 Category: Poetry
 Author: Mike Russell
-Tags: comical, surreal, whimsical
+Tags: culture, humor, wordplay, cryptic
 
 :::poem
 He's a pool of mud and clay

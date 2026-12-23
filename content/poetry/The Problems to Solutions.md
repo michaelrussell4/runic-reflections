@@ -2,7 +2,7 @@ Title: The Problems to Solutions
 Date: 2025/04/22 01:42PM
 Category: Poetry
 Author: Mike Russell
-Tags: satirical, comical, reflective, philosophical
+Tags: psychology, satire, humor
 
 :::poem
 You complain of stress

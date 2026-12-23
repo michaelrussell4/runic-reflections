@@ -2,7 +2,7 @@ Title: An Archetype To Abhor
 Date: 2024/12/13 01:58PM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, satirical
+Tags: morality, satire
 
 :::poem
 Unctuous action catalyzed by greed

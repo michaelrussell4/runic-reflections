@@ -2,7 +2,7 @@ Title: The Icon of Man 🚹
 Date: 2026/10/04 05:49PM
 Category: Short Stories
 Author: Mike Russell
-Tags: comical, logophile, narrative, reflective
+Tags: humor, satire, culture
 
 There I was, breathlessly running to an appointment whose urgency and untimeliness could hardly be understated. My hair did not sway softly in the breeze as I walked but stood resolutely, stoically, as if to encourage me to do the same, as if to say, "onward, brave soldier". A cold bead of sweat betrayed my confidence.
 

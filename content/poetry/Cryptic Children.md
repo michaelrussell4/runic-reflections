@@ -2,7 +2,7 @@ Title: Cryptic Children
 Date: 2024/09/24 09:53AM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, philosophical, religious, reflective
+Tags: theology, epistemology, morality, psychology
 
 :::poem
 The mystical [clairvoyance](https://www.merriam-webster.com/dictionary/clairvoyance)

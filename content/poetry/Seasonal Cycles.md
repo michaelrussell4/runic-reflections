@@ -2,7 +2,7 @@ Title: Seasonal Cycles
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: nature, seasonal, reflective, melancholic
+Tags: nature, allegory, existential
 
 :::poem
 Spring into being blossoming buds

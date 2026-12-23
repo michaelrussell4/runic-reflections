@@ -2,7 +2,7 @@ Title: Poly Parts of Speech
 Date: 2025/04/25 08:23AM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, whimsical, comical, narrative
+Tags: wordplay, humor
 
 :::poem
 I lighted a fire with a match from my light pack since there was no light.

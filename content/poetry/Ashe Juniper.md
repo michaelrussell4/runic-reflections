@@ -2,7 +2,7 @@ Title: Ashe Juniper
 Date: 2026/01/16 01:53PM
 Category: Poetry
 Author: Mike Russell
-Tags: nature, comical, educational, whimsical
+Tags: nature, humor, childrens
 
 :::poem
 Coniferous canopy born from clay

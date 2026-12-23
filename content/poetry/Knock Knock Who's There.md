@@ -2,7 +2,7 @@ Title: Knock Knock, Who's There
 Date: 2026/12/22 06:40PM
 Category: Poetry
 Author: Mike Russell
-Tags: existential, melancholic, religious, serious
+Tags: theology, melancholy, allegory, existential
 
 :::poem
 I asked a stranger and no reply

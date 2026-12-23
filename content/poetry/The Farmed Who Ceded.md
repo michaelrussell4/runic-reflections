@@ -2,7 +2,7 @@ Title: The Farmed Who Ceded 👨‍🌾
 Date: 2025/04/23 03:57PM
 Category: Poetry
 Author: Mike Russell
-Tags: educational, logophile, narrative, whimsical
+Tags: wordplay, language, humor
 
 :::poem
 A farmer once ceded his land he'd seeded

@@ -2,7 +2,7 @@ Title: To Modern Pharisees
 Date: 2026/06/18 02:06PM
 Category: Essays
 Author: Mike Russell
-Tags: religious, educational, philosophical, serious
+Tags: theology, epistemology, culture
 
 When I get explanations of the Trinity from members of mainstream Christian denominations, the response usually resembles Modalism more than Trinitarianism. Most members of the Church of Jesus Christ of Latter-day Saints likewise carry misunderstanding of the Trinity. At the same time, figures claiming to represent Christian orthodoxy accuse Latter-day Saints of having scripture that teaches Modalism. The result is ironic:
 

@@ -2,7 +2,7 @@ Title: Wrestle
 Date: 2025/04/08 01:58PM
 Category: Poetry
 Author: Mike Russell
-Tags: existential, philosophical, reflective, melancholic
+Tags: existential, theology, epistemology, melancholy
 
 :::poem
 Life is a test or a tragedy

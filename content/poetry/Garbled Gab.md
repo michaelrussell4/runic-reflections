@@ -2,7 +2,7 @@ Title: Garbled Gab
 Date: 2025/02/28 12:27PM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, whimsical
+Tags: wordplay, language
 
 :::poem
 Sphinxes screeched and stretched

@@ -2,7 +2,7 @@ Title: Pseudo-Profundity✨
 Date: 2025/05/01 02:53PM
 Category: Poetry
 Author: Mike Russell
-Tags: satirical, philosophical, reflective
+Tags: epistemology, satire, language
 
 :::poem
 Though poet's obscure quip

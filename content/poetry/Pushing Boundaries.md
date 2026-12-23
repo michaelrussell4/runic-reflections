@@ -2,7 +2,7 @@ Title: Pushing Boundaries
 Date: 2026/06/29 09:00PM
 Category: Poetry
 Author: Mike Russell
-Tags: narrative, satirical, childrens, educational
+Tags: allegory, morality
 
 :::poem
 There was a fence put up

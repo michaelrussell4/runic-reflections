@@ -2,7 +2,7 @@ Title: Fools' Fait Accompli
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: existential, philosophical, serious, logophile
+Tags: existential, morality
 
 :::poem
 Death will come—fait accompli

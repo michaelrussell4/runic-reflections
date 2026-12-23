@@ -2,7 +2,7 @@ Title: Sir Donny the Scrawny
 Date: 2025/04/15 02:47PM
 Category: Poetry
 Author: Mike Russell
-Tags: fantasy, logophile, narrative, whimsical
+Tags: fantasy, humor, childrens
 
 :::poem
 Donny read as seconds ticked

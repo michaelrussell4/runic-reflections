@@ -2,7 +2,7 @@ Title: Spotted Hands
 Date: 2026/06/24 07:53AM
 Category: Poetry
 Author: Mike Russell
-Tags: narrative, philosophical, reflective, serious
+Tags: morality, psychology, allegory
 
 :::poem
 His shirt was white

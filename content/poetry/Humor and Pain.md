@@ -2,7 +2,7 @@ Title: Humor And Pain
 Date: 2024/08/20 11:34AM
 Category: Poetry
 Author: Mike Russell
-Tags: philosophical, reflective, existential, melancholic
+Tags: existential, melancholy, psychology
 
 :::poem
 When what one sought

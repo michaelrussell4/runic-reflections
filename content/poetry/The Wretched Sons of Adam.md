@@ -2,7 +2,7 @@ Title: The Wretched Sons Of Adam
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: existential, narrative, philosophical, religious
+Tags: allegory, existential, melancholy, theology
 
 :::poem
 A wild man born into tribulation

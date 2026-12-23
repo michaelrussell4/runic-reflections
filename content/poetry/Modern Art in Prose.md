@@ -2,7 +2,7 @@ Title: Modern Art in Prose
 Date: 2026/06/12 01:31PM
 Category: Poetry
 Author: Mike Russell
-Tags: abstract, comical, satirical, surreal
+Tags: satire, humor, culture
 
 :::poem
 Bleh blobby zoo

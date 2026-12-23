@@ -2,7 +2,7 @@ Title: After A Kind
 Date: 2024/10/14 09:18AM
 Category: Poetry
 Author: Mike Russell
-Tags: abstract, existential, philosophical, reflective
+Tags: psychology, morality, existential
 
 :::poem
 A brain

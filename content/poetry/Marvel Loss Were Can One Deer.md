@@ -2,7 +2,7 @@ Title: Marvel Loss Were Can One Deer
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, religious, narrative
+Tags: theology, language, wordplay, cryptic
 
 :::poem
 I learned in God's acre of the [accouchement](https://www.merriam-webster.com/dictionary/accouchement) of a [neophyte](https://www.merriam-webster.com/dictionary/neophyte) which wast yonder.

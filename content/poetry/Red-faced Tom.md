@@ -2,7 +2,7 @@ Title: Red Faced Tom
 Date: 2025/01/14 12:19PM
 Category: Poetry
 Author: Mike Russell
-Tags: comical, logophile, narrative
+Tags: humor, language, wordplay
 
 :::poem
 Feckless Tom

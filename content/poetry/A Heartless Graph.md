@@ -2,7 +2,7 @@ Title: A Heartless Graph
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: philosophical, reflective, nature, serious
+Tags: allegory, culture, nature, science
 
 :::poem
 Many an eye and many a limb

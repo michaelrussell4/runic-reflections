@@ -2,7 +2,7 @@ Title: Out of Me
 Date: 2026/12/16 11:50AM
 Category: Poetry
 Author: Mike Russell
-Tags: existential, melancholic, reflective, religious
+Tags: devotional, existential, melancholy, morality
 
 :::poem
 In faith I found a hope abound

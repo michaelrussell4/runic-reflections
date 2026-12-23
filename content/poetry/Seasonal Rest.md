@@ -2,7 +2,7 @@ Title: Seasonal Rest
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: nature, seasonal, reflective
+Tags: nature
 
 :::poem
 Searing heat pulses

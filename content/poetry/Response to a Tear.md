@@ -2,7 +2,7 @@ Title: Response to a Tear
 Date: 2026/08/12 09:18PM
 Category: Poetry
 Author: Mike Russell
-Tags: romantic, reflective, serious
+Tags: family, melancholy
 
 :::poem
 Patience and grace for my dear

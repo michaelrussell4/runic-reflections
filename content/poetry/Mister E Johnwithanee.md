@@ -2,7 +2,7 @@ Title: Mister E Johnwithanee
 Date: 2026/06/01 11:25AM
 Category: Poetry
 Author: Mike Russell
-Tags: comical, whimsical
+Tags: humor, wordplay
 
 :::poem
 My name is Mister E Johnwithanee.

@@ -2,7 +2,7 @@ Title: Man Child
 Date: 2024/09/24 09:52AM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, educational, satirical
+Tags: morality, language, satire
 
 :::poem
 [Blithely](https://www.merriam-webster.com/dictionary/Blithely) [impetuous](https://www.merriam-webster.com/dictionary/impetuous)

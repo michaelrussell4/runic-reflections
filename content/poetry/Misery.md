@@ -2,7 +2,7 @@ Title: Misery
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: existential, melancholic, reflective, serious
+Tags: melancholy, existential, psychology
 
 :::poem
 Rescue me from perilous threats

@@ -2,7 +2,7 @@ Title: Enchanted Comb
 Date: 2025/03/20 02:41PM
 Category: Poetry
 Author: Mike Russell
-Tags: whimsical, surreal, comical, logophile
+Tags: humor, wordplay, fantasy, childrens
 
 :::poem
 My hair got messy from wind that had blown

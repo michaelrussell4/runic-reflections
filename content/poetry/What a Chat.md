@@ -2,7 +2,7 @@ Title: What a Chat
 Date: 2026/01/30 01:46 PM
 Category: Poetry
 Author: Mike Russell
-Tags: childrens, whimsical
+Tags: childrens, wordplay
 
 :::poem
 Have you ever seen a bat?

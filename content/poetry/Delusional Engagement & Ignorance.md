@@ -2,7 +2,7 @@ Title: Delusional Engagement & Ignorance
 Date: 2024/08/13 11:42AM
 Category: Poetry
 Author: Mike Russell
-Tags: comical, narrative, satirical
+Tags: satire, allegory, morality, culture
 
 :::poem
 A supercilious zealot

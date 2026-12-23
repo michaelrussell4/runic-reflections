@@ -2,7 +2,7 @@ Title: A Father's Mark
 Date: 2026/05/07 10:57AM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, reflective, serious
+Tags: family, morality, wordplay
 
 :::poem
 The [fell](https://www.merriam-webster.com/dictionary/fell) father [bogarts](https://www.merriam-webster.com/dictionary/bogarts)

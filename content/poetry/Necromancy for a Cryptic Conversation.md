@@ -2,7 +2,7 @@ Title: Necromancy for a Cryptic Conversation
 Date: 2025/03/03 10:40AM
 Category: Poetry
 Author: Mike Russell
-Tags: existential, melancholic, philosophical, reflective
+Tags: existential, melancholy, epistemology
 
 :::poem
 Cold and hard these stones of gray

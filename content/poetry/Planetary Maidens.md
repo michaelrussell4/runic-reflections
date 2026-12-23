@@ -2,7 +2,7 @@ Title: Planetary Maidens
 Date: 2025/03/05 01:07PM
 Category: Poetry
 Author: Mike Russell
-Tags: abstract, nature, whimsical
+Tags: allegory, cryptic, science
 
 :::poem
 Rolling marbles circle

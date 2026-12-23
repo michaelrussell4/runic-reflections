@@ -2,7 +2,7 @@ Title: A Lesson on Rhyming
 Date: 2025/04/16 11:18AM
 Category: Poetry
 Author: Mike Russell
-Tags: comical, educational, logophile, whimsical
+Tags: humor, language, wordplay
 
 :::poem
 If you wish to rhyme with ease

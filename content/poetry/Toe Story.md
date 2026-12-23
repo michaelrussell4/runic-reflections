@@ -2,7 +2,7 @@ Title: Toe Story
 Date: 2026-01-25 14:00:32
 Category: Poetry
 Author: Mike Russell
-Tags: childrens, comical, narrative, whimsical
+Tags: childrens, humor, wordplay
 
 What a day had Mary Mae!
 She woke up and her little toe was gray

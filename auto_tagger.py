@@ -15,6 +15,11 @@ try:
     import pelicanconf
 
     STANDARD_TAGS = set(pelicanconf.STANDARD_TAGS)
+    STANDARD_TAG_DEFINITIONS = getattr(
+        pelicanconf,
+        "STANDARD_TAG_DEFINITIONS",
+        {t: "" for t in pelicanconf.STANDARD_TAGS},
+    )
 except ImportError:
     print("Error: Could not import pelicanconf.py.")
     sys.exit(1)
@@ -88,13 +93,18 @@ def process_file(client, filepath, force_retag=False):
     category = cat_match.group(1).strip() if cat_match and cat_match.group(1).strip() else "literary"
 
     cleaned_body = POEM_FENCE_RE.sub("", body).strip()
-    allowed_tags_str = ", ".join(sorted(STANDARD_TAGS))
+    allowed_tags_guide = "\n".join(
+        f"- {tag}: {STANDARD_TAG_DEFINITIONS[tag]}"
+        if STANDARD_TAG_DEFINITIONS.get(tag)
+        else f"- {tag}"
+        for tag in sorted(STANDARD_TAGS)
+    )
     prompt = (
         f"Read the following {category} piece and provide 1 to 4 comma-separated tags "
-        "that describe its theme, tone, or subject matter. "
-        "You MUST ONLY select tags from the following list. Do not invent any new tags.\n"
-        f"Allowed tags: {allowed_tags_str}\n\n"
-        "Provide ONLY the tags as a single line, lowercase, separated by commas, "
+        "that describe its theme, tone, or subject matter.\n\n"
+        f"Allowed tags:\n{allowed_tags_guide}\n\n"
+        "You MUST ONLY select tags from the list above. Do not invent any new tags. "
+        "Provide ONLY 1 to 4 tags as a single line, lowercase, separated by commas, "
         "with no other text.\n\n"
         f"Piece:\n{cleaned_body}"
     )

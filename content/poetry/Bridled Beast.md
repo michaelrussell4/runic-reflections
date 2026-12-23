@@ -2,7 +2,7 @@ Title: Bridled Beast
 Date: 2026/06/17 09:28PM
 Category: Poetry
 Author: Mike Russell
-Tags: abstract, philosophical, religious, serious
+Tags: allegory, cryptic, morality, theology
 
 :::poem
 She dislikes the crunching bones

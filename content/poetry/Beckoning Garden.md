@@ -2,7 +2,7 @@ Title: Beckoning Garden
 Date: 2025/04/28 10:30AM
 Category: Poetry
 Author: Mike Russell
-Tags: nature, nostalgic, reflective, religious
+Tags: nature, melancholy, theology, existential
 
 :::poem
 Implanted in the human heart

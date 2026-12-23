@@ -2,7 +2,7 @@ Title: A Delphic Prophecy
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, abstract, religious, serious
+Tags: wordplay, language, cryptic, theology
 
 :::poem
 A [putrid](https://www.merriam-webster.com/dictionary/putrid) [pulchritude](https://www.merriam-webster.com/dictionary/pulchritude)—a [perverse](https://www.merriam-webster.com/dictionary/perverse) ploy

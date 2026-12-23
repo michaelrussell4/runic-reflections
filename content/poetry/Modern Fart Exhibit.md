@@ -2,7 +2,7 @@ Title: Modern Fart Exhibit
 Date: 2026/06/12 01:29PM
 Category: Poetry
 Author: Mike Russell
-Tags: satirical, nostalgic, reflective, narrative
+Tags: culture, satire
 
 :::poem
 I stepped into the gallery

@@ -2,7 +2,7 @@ Title: The Cryptic Poem 1
 Date: 2019/07/15 10:43AM
 Category: Poetry
 Author: Mike Russell
-Tags: educational, narrative, surreal, whimsical
+Tags: cryptic, science, wordplay
 
 :::poem
 There was a night I had a dream

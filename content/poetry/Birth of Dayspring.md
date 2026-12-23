@@ -2,7 +2,7 @@ Title: Birth Of Dayspring
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: nature, reflective, philosophical
+Tags: nature, allegory
 
 :::poem
 Strange winds blow as eerie prose

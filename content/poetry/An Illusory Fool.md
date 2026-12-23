@@ -2,7 +2,7 @@ Title: An Illusory Fool
 Date: 2025/03/06 12:52PM
 Category: Poetry
 Author: Mike Russell
-Tags: abstract, existential, philosophical
+Tags: epistemology, mythology, psychology
 
 :::poem
 Mister trickster

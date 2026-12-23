@@ -2,7 +2,7 @@ Title: Doldrum Drifting
 Date: 2025/03/14 03:59PM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, melancholic, reflective
+Tags: existential, melancholy, wordplay
 
 :::poem
 Ennui, fatigue, weary

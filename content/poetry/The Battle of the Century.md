@@ -2,7 +2,7 @@ Title: The Battle of the Century ♟️
 Date: 2025/04/02 11:49AM
 Category: Poetry
 Author: Mike Russell
-Tags: narrative, religious, philosophical, serious
+Tags: allegory, cryptic, theology, wordplay
 
 :::poem
 The victorious tale of

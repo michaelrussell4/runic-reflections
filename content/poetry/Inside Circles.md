@@ -2,7 +2,7 @@ Title: Inside Circles
 Date: 2026/06/23 03:25PM
 Category: Poetry
 Author: Mike Russell
-Tags: philosophical, existential, abstract, reflective
+Tags: epistemology, science, theology
 
 :::poem
 The puzzle cannot well be solved

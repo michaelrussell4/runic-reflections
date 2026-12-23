@@ -2,7 +2,7 @@ Title: A Fond Appreciation
 Date: 2026/01/05 09:48PM
 Category: Poetry
 Author: Mike Russell
-Tags: romantic, comical, narrative
+Tags: family, humor
 
 :::poem
 I remarked to my wife, my dear

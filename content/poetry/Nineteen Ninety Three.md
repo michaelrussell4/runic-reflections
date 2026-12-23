@@ -2,7 +2,7 @@ Title: Every Man Wants to Kill Demons
 Date: 2026/09/24 10:53PM
 Category: Poetry
 Author: Mike Russell
-Tags: comical, fantasy, nostalgic
+Tags: culture, cryptic, fantasy, humor
 
 💀👹🪚💥🔫
 

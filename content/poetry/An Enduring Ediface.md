@@ -2,7 +2,7 @@ Title: An Enduring Ediface
 Date: 2026/02/20 04:26PM
 Category: Poetry
 Author: Mike Russell
-Tags: existential, philosophical, reflective, religious
+Tags: epistemology, existential, theology
 
 <img src="{static}/images/Woman_teaching_geometry.jpg" class="poem-img">
 

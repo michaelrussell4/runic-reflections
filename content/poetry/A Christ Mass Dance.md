@@ -2,7 +2,7 @@ Title: A Christ Mass Dance
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: seasonal, religious, childrens, whimsical
+Tags: allegory, childrens, cryptic, theology
 
 :::poem
 From the northern pole a pipe was played

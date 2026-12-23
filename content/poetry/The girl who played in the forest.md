@@ -2,7 +2,7 @@ Title: The Girl Who Played In The Forest
 Date: 2024/08/23 10:41AM
 Category: Poetry
 Author: Mike Russell
-Tags: childrens, narrative, nature, religious
+Tags: childrens, nature, devotional, family
 
 :::poem
 Once during the early summer in woodlands far away

@@ -2,7 +2,7 @@ Title: A Curious Taste
 Date: 2026/06/29 08:39PM
 Category: Poetry
 Author: Mike Russell
-Tags: reflective, philosophical, whimsical
+Tags: allegory, psychology, humor
 
 :::poem
 A child prefers the simple or sweet

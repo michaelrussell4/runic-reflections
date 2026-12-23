@@ -2,7 +2,7 @@ Title: Sycophant
 Date: 2026/05/07 11:38AM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, satirical, serious
+Tags: morality, psychology, satire
 
 :::poem
 A suave [facade](https://www.merriam-webster.com/dictionary/facade)

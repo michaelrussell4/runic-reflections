@@ -2,7 +2,7 @@ Title: Eventide Pondering
 Date: 2024/09/03 10:45AM
 Category: Poetry
 Author: Mike Russell
-Tags: religious, reflective, melancholic, nature
+Tags: devotional, melancholy, nature
 
 :::poem
 A pursuit, a treasure

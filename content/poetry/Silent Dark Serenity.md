@@ -2,7 +2,7 @@ Title: Silent Dark Serenity
 Date: 2025/01/02 03:49PM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, nature, reflective
+Tags: nature, devotional
 
 :::poem
 Her lucent rays upon me lay

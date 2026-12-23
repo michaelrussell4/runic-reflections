@@ -2,7 +2,7 @@ Title: Cedar Fever Cease and Desist
 Date: 2026/01/16 02:52PM
 Category: Poetry
 Author: Mike Russell
-Tags: comical, nature, seasonal, whimsical
+Tags: nature, humor
 
 :::poem
 Dear Mountain Cedar,

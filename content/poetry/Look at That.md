@@ -2,7 +2,7 @@ Title: Look at That 🐱
 Date: 2025/03/19 11:31AM
 Category: Poetry
 Author: Mike Russell
-Tags: childrens, comical, narrative, whimsical
+Tags: childrens, humor, wordplay
 
 :::poem
 A fat rat ate a bat

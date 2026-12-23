@@ -2,7 +2,7 @@ Title: The Tree of Life
 Date: 2025/02/04 09:20PM
 Category: Poetry
 Author: Mike Russell
-Tags: religious, narrative, serious
+Tags: allegory, cryptic, mythology, theology
 
 :::poem
 In the midst of eternity

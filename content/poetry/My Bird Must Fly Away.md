@@ -2,7 +2,7 @@ Title: My Bird Must Fly Away
 Date: 2026/09/05 10:17PM
 Category: Poetry
 Author: Mike Russell
-Tags: melancholic, narrative, reflective
+Tags: family, allegory, melancholy
 
 :::poem
 A small and feeble bird one day

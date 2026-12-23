@@ -2,7 +2,7 @@ Title: Silly Southern Sass
 Date: 2024/09/05 12:15PM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, comical, whimsical
+Tags: humor, language, wordplay
 
 :::poem
 [Flummadiddle](https://www.merriam-webster.com/dictionary/Flummadiddle), [taradiddles](https://www.merriam-webster.com/dictionary/taradiddles) [dribble](https://www.merriam-webster.com/dictionary/dribble) from my mouth

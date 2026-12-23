@@ -2,7 +2,7 @@ Title: Sportmantoe
 Date: 2026/05/26 11:57AM
 Category: Poetry
 Author: Mike Russell
-Tags: comical, logophile, whimsical
+Tags: humor, wordplay, language
 
 :::poem
 It's likely not handy
