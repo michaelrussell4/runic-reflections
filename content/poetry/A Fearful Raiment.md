@@ -2,7 +2,7 @@ Title: A Fearful Raiment
 Date: 2024/08/13 11:15AM
 Category: Poetry
 Author: Mike Russell
-Tags: existential, philosophical, reflective, melancholic
+Tags: existential, philosophical, reflective, serious
 
 :::poem
 Naked come I into the world

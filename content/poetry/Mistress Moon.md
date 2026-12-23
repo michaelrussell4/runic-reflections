@@ -2,7 +2,7 @@ Title: Mistress Moon
 Date: 2026/12/22 10:38AM
 Category: Poetry
 Author: Mike Russell
-Tags: whimsical, fantasy
+Tags: childrens, comical, narrative, whimsical
 
 :::poem
 One night I spoke to Mistress Moon

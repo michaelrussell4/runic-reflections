@@ -2,7 +2,7 @@ Title: Sycophant
 Date: 2026/05/07 11:38AM
 Category: Poetry
 Author: Mike Russell
-Tags: philosophical, reflective, serious, abstract
+Tags: logophile, satirical, serious
 
 :::poem
 A suave [facade](https://www.merriam-webster.com/dictionary/facade)

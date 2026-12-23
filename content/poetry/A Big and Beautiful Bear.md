@@ -2,7 +2,7 @@ Title: A Big And Beautiful Bear
 Date: 2024/07/18 03:06PM
 Category: Poetry
 Author: Mike Russell
-Tags: narrative, melancholic, whimsical, reflective
+Tags: comical, fantasy, narrative, whimsical
 
 :::poem
 Poor Callisto, you're stuck in a rut

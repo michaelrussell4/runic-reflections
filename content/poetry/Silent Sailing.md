@@ -2,7 +2,7 @@ Title: Silent Sailing
 Date: 2024/12/05 03:23PM
 Category: Poetry
 Author: Mike Russell
-Tags: narrative, logophile, melancholic, serious
+Tags: comical, logophile, narrative, whimsical
 
 :::poem
 A sedate sailor with lugubrious crew

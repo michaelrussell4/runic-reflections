@@ -2,7 +2,7 @@ Title: The Pedant's Last Plea
 Date: 2026/05/07 03:19PM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, narrative, satirical, serious
+Tags: logophile, satirical, comical, narrative
 
 :::poem
 Ye who cause such suffering and [woe](https://www.merriam-webster.com/dictionary/woe)

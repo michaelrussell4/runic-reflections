@@ -2,7 +2,7 @@ Title: Requiem Of Quietude
 Date: 2024/09/24 09:51AM
 Category: Poetry
 Author: Mike Russell
-Tags: reflective, melancholic, nostalgic, philosophical
+Tags: logophile, melancholic, nostalgic, reflective
 
 :::poem
 A [susurrous](https://www.merriam-webster.com/dictionary/susurrous) chapel—ambience serene

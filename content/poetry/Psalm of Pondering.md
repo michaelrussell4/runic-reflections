@@ -2,7 +2,7 @@ Title: Psalm Of Pondering
 Date: 2024/12/23 11:53AM
 Category: Poetry
 Author: Mike Russell
-Tags: existential, philosophical, religious, reflective
+Tags: religious, philosophical, existential, reflective
 
 :::poem
 Who art thou and who am I?

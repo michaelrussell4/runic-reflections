@@ -2,7 +2,7 @@ Title: Internal Torment
 Date: 2024/11/01 11:38AM
 Category: Poetry
 Author: Mike Russell
-Tags: religious, philosophical, existential, reflective
+Tags: religious, philosophical, reflective, serious
 
 :::poem
 Can vinegar bitter bite my tongue

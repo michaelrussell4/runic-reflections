@@ -2,7 +2,7 @@ Title: Burnout
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: reflective, melancholic, existential, philosophical
+Tags: logophile, melancholic, philosophical, reflective
 
 :::poem
 Why this [ennui](https://www.merriam-webster.com/dictionary/ennui) doth on [Frigg's day](https://www.merriam-webster.com/dictionary/Friday) be?

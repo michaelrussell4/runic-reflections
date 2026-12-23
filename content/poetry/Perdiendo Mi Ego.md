@@ -2,7 +2,7 @@ Title: Perdiendo Mi Ego
 Date: 2024/09/04 04:16PM
 Category: Poetry
 Author: Mike Russell
-Tags: religious, existential, reflective
+Tags: religious, reflective, philosophical, existential
 
 :::poem
 With mi amigo Ego I tango

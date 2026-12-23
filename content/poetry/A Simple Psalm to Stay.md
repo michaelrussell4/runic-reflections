@@ -2,7 +2,7 @@ Title: A Simple Psalm to Stay
 Date: 2025/09/21 09:23PM
 Category: Poetry
 Author: Mike Russell
-Tags: religious, serious, existential
+Tags: religious, reflective, serious
 
 :::poem
 Though waves tend me astray

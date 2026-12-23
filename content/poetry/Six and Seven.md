@@ -2,7 +2,7 @@ Title: Six And Seven
 Date: 2025/01/27 12:57PM
 Category: Poetry
 Author: Mike Russell
-Tags: religious, narrative, serious, philosophical
+Tags: religious, narrative, serious, reflective
 
 :::poem
 In the beginning 'twas empty and dark

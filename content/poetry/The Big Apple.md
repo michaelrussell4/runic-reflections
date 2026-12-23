@@ -2,7 +2,7 @@ Title: The Big Apple
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: narrative, whimsical, surreal, logophile
+Tags: logophile, narrative, comical, whimsical
 
 :::poem
 Lord Archibald Yorkshire III

@@ -2,7 +2,7 @@ Title: Loaf Life 🍞
 Date: 2026/03/04 02:18PM
 Category: Poetry
 Author: Mike Russell
-Tags: whimsical, educational, childrens
+Tags: whimsical, comical, educational
 
 :::poem
 Here's a cool rule you don't learn in school

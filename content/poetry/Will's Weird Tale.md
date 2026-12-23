@@ -2,7 +2,7 @@ Title: Will's Weird Tale
 Date: 2025/04/10 01:42PM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, whimsical, surreal, comical
+Tags: childrens, comical, narrative, whimsical
 
 :::poem
 William Wilson was called Will

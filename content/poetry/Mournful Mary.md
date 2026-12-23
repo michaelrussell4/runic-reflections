@@ -2,7 +2,7 @@ Title: Mournful Mary
 Date: 2024/12/09 10:13AM
 Category: Poetry
 Author: Mike Russell
-Tags: melancholic, narrative, reflective, serious
+Tags: melancholic, narrative, reflective
 
 :::poem
 Mournful mary

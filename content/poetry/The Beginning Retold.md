@@ -2,7 +2,7 @@ Title: The Beginning Retold
 Date: 2026/09/25 09:13PM
 Category: Poetry
 Author: Mike Russell
-Tags: religious, philosophical, existential, abstract
+Tags: religious, existential, philosophical, serious
 
 :::poem
 In the beginning there was darkness

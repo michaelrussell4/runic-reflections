@@ -2,7 +2,7 @@ Title: A Forgotten Absurdity
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: existential, philosophical, reflective, melancholic
+Tags: existential, melancholic, philosophical, reflective
 
 :::poem
 Not a blissful ignorance is this to me

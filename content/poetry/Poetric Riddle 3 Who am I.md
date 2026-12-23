@@ -2,7 +2,7 @@ Title: Poetric Riddle 3: Who am I?
 Date: 2019/08/21 03:42PM
 Category: Poetry
 Author: Mike Russell
-Tags: reflective, narrative, abstract, whimsical
+Tags: abstract, logophile, reflective, whimsical
 
 :::poem
 Kindness was not my constant companion

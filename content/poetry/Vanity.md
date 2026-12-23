@@ -2,7 +2,7 @@ Title: Vanity
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: philosophical, comical, satirical
+Tags: comical, satirical
 
 :::poem
 The meek see the beauty deep within

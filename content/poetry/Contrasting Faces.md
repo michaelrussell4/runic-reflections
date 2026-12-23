@@ -2,7 +2,7 @@ Title: Contrasting Faces
 Date: 2026/06/29 06:18PM
 Category: Poetry
 Author: Mike Russell
-Tags: melancholic, existential, philosophical, reflective
+Tags: existential, melancholic, philosophical, reflective
 
 :::poem
 The bird and the fox at play today

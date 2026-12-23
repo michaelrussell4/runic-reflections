@@ -2,7 +2,7 @@ Title: Push Notifications
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: reflective, logophile, narrative
+Tags: logophile, satirical, whimsical
 
 :::poem
 A [furtive](https://www.merriam-webster.com/dictionary/furtive) appearance solicits my glance

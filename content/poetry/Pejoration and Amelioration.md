@@ -2,7 +2,7 @@ Title: Pejoration and Amelioration
 Date: 2026/05/14 10:33AM
 Category: Poetry
 Author: Mike Russell
-Tags: philosophical, religious, reflective, serious
+Tags: logophile, philosophical, reflective, religious
 
 :::poem
 'Tis not known unto this tragedy

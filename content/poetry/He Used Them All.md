@@ -2,7 +2,7 @@ Title: He Used Them All
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, melancholic, abstract, philosophical
+Tags: logophile, fantasy, narrative, melancholic
 
 :::poem
 A [phantasm](https://www.merriam-webster.com/dictionary/phantasm) [containing](https://www.merriam-webster.com/dictionary/containing) the [paladin](https://www.merriam-webster.com/dictionary/paladin) of hope

@@ -2,7 +2,7 @@ Title: Can You Will
 Date: 2025/03/07 10:49AM
 Category: Poetry
 Author: Mike Russell
-Tags: existential, philosophical, serious
+Tags: existential, philosophical, reflective
 
 :::poem
 You will live

@@ -2,7 +2,7 @@ Title: My Wife 👩
 Date: 2025/04/02 02:00PM
 Category: Poetry
 Author: Mike Russell
-Tags: romantic, reflective, serious, philosophical
+Tags: comical, romantic, religious
 
 :::poem
 Some women hit the club with a new spray tan

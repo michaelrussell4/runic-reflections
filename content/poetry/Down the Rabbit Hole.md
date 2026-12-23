@@ -2,7 +2,7 @@ Title: Down The Rabbit Hole
 Date: 2024/11/05 01:35PM
 Category: Poetry
 Author: Mike Russell
-Tags: childrens, fantasy, whimsical, philosophical
+Tags: childrens, fantasy, narrative, whimsical
 
 :::poem
 Lovely little Alice ran to catch a rabbit

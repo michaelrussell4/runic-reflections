@@ -2,7 +2,7 @@ Title: The Word Is Light
 Date: 2025/01/08 12:43PM
 Category: Poetry
 Author: Mike Russell
-Tags: abstract, existential, philosophical, religious
+Tags: philosophical, religious, abstract, serious
 
 :::poem
 Language embedded with information

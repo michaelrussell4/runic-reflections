@@ -2,7 +2,7 @@ Title: Plea From Painful Ignorance
 Date: 2024/10/22 01:09PM
 Category: Poetry
 Author: Mike Russell
-Tags: religious, existential, philosophical, melancholic
+Tags: religious, melancholic, reflective, existential
 
 :::poem
 Thy mysteries are great 'tis true

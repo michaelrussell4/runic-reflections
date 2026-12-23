@@ -2,7 +2,7 @@ Title: You'Ll Get There, Michael
 Date: 2024/10/01 08:43AM
 Category: Poetry
 Author: Mike Russell
-Tags: religious, whimsical, philosophical
+Tags: whimsical, comical, religious
 
 :::poem
 How do you get there, Michael?

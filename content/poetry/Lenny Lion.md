@@ -2,7 +2,7 @@ Title: Lenny Lion
 Date: 2026/02/24 04:47PM
 Category: Poetry
 Author: Mike Russell
-Tags: childrens, comical, whimsical
+Tags: childrens, comical, narrative, whimsical
 
 :::poem
 Lenny Lion's lollypop

@@ -2,7 +2,7 @@ Title: Hiding Under Words
 Date: 2026/08/15 11:06AM
 Category: Poetry
 Author: Mike Russell
-Tags: philosophical, reflective, serious
+Tags: satirical, reflective, philosophical
 
 :::poem
 Old John Jude had words so crude

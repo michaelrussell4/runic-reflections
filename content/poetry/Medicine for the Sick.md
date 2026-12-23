@@ -2,7 +2,7 @@ Title: Medicine for the Sick
 Date: 2025/08/03 10:29PM
 Category: Poetry
 Author: Mike Russell
-Tags: religious, reflective, serious, narrative
+Tags: religious, reflective, serious
 
 :::poem
 Bless me, Father

@@ -2,7 +2,7 @@ Title: A Great And Terrible Day
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: philosophical, religious, fantasy, existential
+Tags: religious, philosophical, serious, logophile
 
 :::poem
 Oh how I **pine** for Wisdom

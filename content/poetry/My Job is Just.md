@@ -2,7 +2,7 @@ Title: My Job Is Just
 Date: 2024/12/23 11:53AM
 Category: Poetry
 Author: Mike Russell
-Tags: religious, philosophical, melancholic, existential
+Tags: religious, philosophical, serious, melancholic
 
 :::poem
 Job was just, his complaint valid

@@ -2,7 +2,7 @@ Title: Know No Thing
 Date: 2025/03/25 09:57PM
 Category: Poetry
 Author: Mike Russell
-Tags: philosophical, reflective, serious, existential
+Tags: philosophical, reflective
 
 :::poem
 Do you know a thing?

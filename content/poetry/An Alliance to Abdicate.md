@@ -2,7 +2,7 @@ Title: An Alliance To Abdicate
 Date: 2024/12/13 02:13PM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, serious, existential, surreal
+Tags: abstract, fantasy, logophile, melancholic
 
 :::poem
 Abstruse elves abscond mine eye

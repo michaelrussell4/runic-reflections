@@ -2,7 +2,7 @@ Title: A Striking Reality
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: religious, philosophical, reflective, logophile
+Tags: logophile, nature, philosophical, religious
 
 <img src="{static}/images/A Striking Reality.png" class="poem-img">
 

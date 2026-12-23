@@ -2,7 +2,7 @@ Title: Modern Medicine Malady
 Date: 2026/06/24 01:16PM
 Category: Poetry
 Author: Mike Russell
-Tags: religious, existential, philosophical, reflective
+Tags: religious, reflective, serious
 
 :::poem
 I'm tired I'm sore

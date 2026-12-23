@@ -2,7 +2,7 @@ Title: Mistaken Pairs
 Date: 2025/02/28 12:59PM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, comical, whimsical, educational
+Tags: logophile, whimsical, educational, comical
 
 :::poem
 I advise you to accept advice

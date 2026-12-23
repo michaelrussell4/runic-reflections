@@ -2,7 +2,7 @@ Title: Zapped
 Date: 2024/10/11 03:12PM
 Category: Poetry
 Author: Mike Russell
-Tags: existential, melancholic, philosophical, reflective
+Tags: existential, melancholic, reflective, serious
 
 :::poem
 Like a bug of night

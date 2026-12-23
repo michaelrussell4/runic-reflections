@@ -2,7 +2,7 @@ Title: Have It Your Way
 Date: 2025/05/24 08:29AM
 Category: Poetry
 Author: Mike Russell
-Tags: philosophical, reflective, existential, serious
+Tags: philosophical, reflective, serious
 
 :::poem
 The vagabond wants stability

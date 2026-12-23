@@ -2,7 +2,7 @@ Title: The Animal Fair Continued
 Date: 2026/06/16 04:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: childrens, comical, whimsical
+Tags: childrens, comical, narrative, whimsical
 
 :::poem
 I went to the animal fair

@@ -2,7 +2,7 @@ Title: Gas Light
 Date: 2024/10/22 01:08PM
 Category: Poetry
 Author: Mike Russell
-Tags: melancholic, reflective, existential, surreal
+Tags: melancholic, reflective, serious, surreal
 
 :::poem
 Poor gal Bella, to be fooled

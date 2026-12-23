@@ -2,7 +2,7 @@ Title: Job Well Done
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: religious, existential, melancholic, philosophical
+Tags: logophile, philosophical, religious, serious
 
 :::poem
 [Capricious](https://www.merriam-webster.com/dictionary/Capricious) [fait accomplis](https://www.merriam-webster.com/dictionary/accomplis) unfold

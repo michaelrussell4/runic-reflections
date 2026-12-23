@@ -2,7 +2,7 @@ Title: Inscrutable Attention🧠
 Date: 2025/05/01 10:11AM
 Category: Poetry
 Author: Mike Russell
-Tags: abstract, existential, philosophical, melancholic
+Tags: philosophical, existential, abstract, serious
 
 :::poem
 I am not where you think I am

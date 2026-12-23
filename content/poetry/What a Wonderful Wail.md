@@ -2,7 +2,7 @@ Title: What a Wonderful Wail
 Date: 2026/09/24 10:34PM
 Category: Poetry
 Author: Mike Russell
-Tags: nature, existential, philosophical, serious
+Tags: nature, philosophical, existential, serious
 
 :::poem
 Deliberately Nature designs

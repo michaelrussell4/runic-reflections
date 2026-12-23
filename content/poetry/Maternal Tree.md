@@ -2,7 +2,7 @@ Title: Maternal Tree
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: reflective, nature, religious, serious
+Tags: nature, reflective, religious
 
 :::poem
 My mom's like a tree

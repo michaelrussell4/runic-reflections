@@ -2,7 +2,7 @@ Title: From Slumbering to Spring
 Date: 2025/03/03 09:48AM
 Category: Poetry
 Author: Mike Russell
-Tags: nature, seasonal, reflective
+Tags: nature, seasonal
 
 :::poem
 Still cold dormancy

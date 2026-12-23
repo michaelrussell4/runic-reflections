@@ -2,7 +2,7 @@ Title: Unfound Reason
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: religious, philosophical, existential, reflective
+Tags: religious, philosophical, reflective, serious
 
 :::poem
 Fingerprints found but are mistaken for tarnish

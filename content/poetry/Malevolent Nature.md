@@ -2,7 +2,7 @@ Title: Malevolent Nature
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: philosophical, existential, religious, reflective
+Tags: narrative, nature, philosophical, religious
 
 :::poem
 Out I walked on stone terrain

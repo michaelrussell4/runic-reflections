@@ -2,7 +2,7 @@ Title: Unsolved Burden
 Date: 2026/09/05 10:49PM
 Category: Poetry
 Author: Mike Russell
-Tags: existential, melancholic, reflective, religious
+Tags: melancholic, narrative, reflective, religious
 
 :::poem
 A burden was laid on me

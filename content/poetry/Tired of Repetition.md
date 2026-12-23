@@ -2,7 +2,7 @@ Title: Tired Of Repetition
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: melancholic, reflective, serious, existential
+Tags: logophile, melancholic, reflective, serious
 
 :::poem
 Maybe I need to sweep

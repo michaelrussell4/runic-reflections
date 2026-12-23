@@ -2,7 +2,7 @@ Title: Decision Tree
 Date: 2026/02/02 09:47PM
 Category: Poetry
 Author: Mike Russell
-Tags: existential, philosophical, reflective, serious
+Tags: existential, philosophical, reflective
 
 :::poem
 Each decision's a branch on the tree

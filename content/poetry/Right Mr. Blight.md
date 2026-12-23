@@ -2,7 +2,7 @@ Title: Right Mr. Blight
 Date: 2025/03/19 01:25PM
 Category: Poetry
 Author: Mike Russell
-Tags: comical, whimsical, fantasy, childrens
+Tags: comical, whimsical, fantasy
 
 :::poem
 Old Mr. Blight was always right

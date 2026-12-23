@@ -2,7 +2,7 @@ Title: Constricted Conclusion 🐍
 Date: 2026/05/19 09:14AM
 Category: Poetry
 Author: Mike Russell
-Tags: existential, philosophical, abstract, reflective
+Tags: philosophical, existential, abstract, serious
 
 :::poem
 The painful disagreement of logic and man's mind

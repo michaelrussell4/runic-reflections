@@ -2,7 +2,7 @@ Title: Pip Show Estella
 Date: 2024/09/27 02:10PM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, melancholic, existential, narrative
+Tags: logophile, romantic, narrative, melancholic
 
 :::poem
 For her [saccharine](https://www.merriam-webster.com/dictionary/saccharine) beauty

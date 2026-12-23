@@ -2,7 +2,7 @@ Title: Departure Of Faith
 Date: 2025/01/17 02:24PM
 Category: Poetry
 Author: Mike Russell
-Tags: religious, existential, serious
+Tags: religious, philosophical, reflective, serious
 
 :::poem
 Walk ye warily from thy faith

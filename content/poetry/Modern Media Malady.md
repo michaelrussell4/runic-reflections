@@ -2,7 +2,7 @@ Title: Modern Media Malady
 Date: 2025/01/03 10:14AM
 Category: Poetry
 Author: Mike Russell
-Tags: serious, melancholic, existential, reflective
+Tags: serious, reflective, melancholic, existential
 
 :::poem
 Digital candy like cocaine or brandy

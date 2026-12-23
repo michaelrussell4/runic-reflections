@@ -2,7 +2,7 @@ Title: To Wait The Wait
 Date: 2024/08/15 03:49PM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, comical, whimsical
+Tags: logophile, whimsical, comical, childrens
 
 :::poem
 If you plant some plants in pots

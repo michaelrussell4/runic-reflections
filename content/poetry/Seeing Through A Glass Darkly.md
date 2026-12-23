@@ -2,7 +2,7 @@ Title: Seeing Through A Glass Darkly
 Date: 2024/08/15 02:21PM
 Category: Poetry
 Author: Mike Russell
-Tags: existential, philosophical, melancholic, reflective
+Tags: existential, melancholic, philosophical, reflective
 
 :::poem
 My reflection in darkness beckons my entrance

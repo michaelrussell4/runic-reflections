@@ -2,7 +2,7 @@ Title: Unriht Wronge
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: philosophical, reflective, melancholic, existential
+Tags: philosophical, religious, reflective, logophile
 
 :::poem
 'Tis not sin if not in ken

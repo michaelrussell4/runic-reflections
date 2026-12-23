@@ -2,7 +2,7 @@ Title: Family
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: romantic, educational, philosophical, serious
+Tags: reflective, religious, serious
 
 :::poem
 Fulfilled in loving company

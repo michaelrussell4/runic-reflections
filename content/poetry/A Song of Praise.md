@@ -2,7 +2,7 @@ Title: A Song Of Praise
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: religious, serious, reflective
+Tags: religious, reflective, serious
 
 :::poem
 God Thou art good forever

@@ -2,7 +2,7 @@ Title: Obstreperous Equilibrium
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: satirical, philosophical, melancholic, serious
+Tags: logophile, satirical, philosophical, serious
 
 :::poem
 The powers of persuasion contend for control

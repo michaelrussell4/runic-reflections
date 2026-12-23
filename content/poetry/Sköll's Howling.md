@@ -2,7 +2,7 @@ Title: Sköll'S Howling
 Date: 2024/10/01 08:33AM
 Category: Poetry
 Author: Mike Russell
-Tags: melancholic, romantic, serious, narrative
+Tags: nature, melancholic, romantic, logophile
 
 :::poem
 Lupine laments for a lunar bride

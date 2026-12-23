@@ -2,7 +2,7 @@ Title: Dreamy Exercise
 Date: 2026/02/24 04:45PM
 Category: Poetry
 Author: Mike Russell
-Tags: surreal, abstract, narrative, fantasy
+Tags: childrens, nature, surreal, whimsical
 
 :::poem
 A spark in the dark makes a fire warm

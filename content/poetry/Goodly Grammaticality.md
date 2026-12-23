@@ -2,7 +2,7 @@ Title: Goodly Grammaticality
 Date: 2025/02/28 11:21AM
 Category: Poetry
 Author: Mike Russell
-Tags: childrens, whimsical, narrative
+Tags: whimsical, childrens, nature
 
 :::poem
 I ran so fast

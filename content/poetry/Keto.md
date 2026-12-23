@@ -2,7 +2,7 @@ Title: Keto
 Date: 2024/07/12 02:33PM
 Category: Poetry
 Author: Mike Russell
-Tags: narrative, reflective
+Tags: comical, narrative, whimsical
 
 :::poem
 I had a diet that was very sweet

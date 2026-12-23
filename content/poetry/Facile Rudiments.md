@@ -2,7 +2,7 @@ Title: Facile Rudiments
 Date: 2026/05/26 12:19PM
 Category: Poetry
 Author: Mike Russell
-Tags: logophile, whimsical, satirical
+Tags: logophile, satirical, comical
 
 :::poem
 [Agathokakological](https://www.merriam-webster.com/dictionary/Agathokakological) [plebeians](https://www.merriam-webster.com/dictionary/plebeians)...

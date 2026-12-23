@@ -2,7 +2,7 @@ Title: Twisted Terror
 Date: 2025/10/22 09:32PM
 Category: Poetry
 Author: Mike Russell
-Tags: melancholic, reflective, existential, nostalgic
+Tags: melancholic, reflective, existential, serious
 
 :::poem
 Once I lived in harmony

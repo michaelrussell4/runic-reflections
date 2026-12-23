@@ -2,7 +2,7 @@ Title: The Place of the Will
 Date: 2025/04/10 12:57PM
 Category: Poetry
 Author: Mike Russell
-Tags: religious, philosophical, existential, reflective
+Tags: religious, reflective, philosophical, existential
 
 :::poem
 I've got a plan

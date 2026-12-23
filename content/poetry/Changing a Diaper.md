@@ -2,7 +2,7 @@ Title: Changing a Diaper 💩
 Date: 2025/04/21 02:04PM
 Category: Poetry
 Author: Mike Russell
-Tags: satirical, comical, fantasy, narrative
+Tags: comical, logophile, narrative, whimsical
 
 :::poem
 Odoriferous specters bear unwanted news

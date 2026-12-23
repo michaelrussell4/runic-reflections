@@ -2,7 +2,7 @@ Title: Lose Thyself
 Date: 2025/02/03 10:21PM
 Category: Poetry
 Author: Mike Russell
-Tags: philosophical, reflective, existential, serious
+Tags: reflective, philosophical, existential, serious
 
 :::poem
 My eyes set my direction
