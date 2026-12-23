@@ -43,4 +43,4 @@ Tags: religious, serious
 
 ## Notes
 
-Not sure if anyone's used the scheme to spell before. His eye sees all.
+I hate to write a dark story. Not sure if anyone's used the scheme to spell before. His eye sees all.
