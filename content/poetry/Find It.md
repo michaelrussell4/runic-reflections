@@ -2,6 +2,7 @@ Title: Find It
 Date: 2026/12/24 02:37PM
 Category: Poetry
 Author: Mike Russell
+Tags: morality, existential
 
 :::poem
 If I do what I want
