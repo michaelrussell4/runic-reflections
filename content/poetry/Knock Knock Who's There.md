@@ -18,7 +18,7 @@ Forgotten would be my grief
 The silent stranger stared
 And watched me sleeping there
 He heard, I spoke
-He hid and I awoke
+He hid, I awoke
 I know not why
 I knot not aught
 I wander in the night
